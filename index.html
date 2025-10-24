@@ -1,0 +1,35 @@
+Algorithme CompterPhrase
+    Début
+        // Déclaration des variables
+        phrase ← ""      // pour stocker la phrase si besoin
+        longueur ← 0     // compteur pour la longueur
+        mots ← 1         // compteur de mots, commence à 1
+        voyelles ← 0     // compteur de voyelles
+
+        Afficher "Entrez une phrase se terminant par un point : "
+        
+        Lire caractère c  // lire caractère par caractère
+        
+        Tant que c ≠ '.' Faire
+            longueur ← longueur + 1
+
+            // Vérifier si c est une voyelle
+            Si c = 'a' ou c = 'e' ou c = 'i' ou c = 'o' ou c = 'u' ou
+               c = 'A' ou c = 'E' ou c = 'I' ou c = 'O' ou c = 'U' Alors
+                voyelles ← voyelles + 1
+            FinSi
+
+            // Vérifier les espaces pour compter les mots
+            Si c = ' ' Alors
+                mots ← mots + 1
+            FinSi
+
+            Lire caractère c
+        FinTantQue
+
+        longueur ← longueur + 1 // Ajouter le point à la longueur
+
+        Afficher "Longueur de la phrase : ", longueur
+        Afficher "Nombre de mots : ", mots
+        Afficher "Nombre de voyelles : ", voyelles
+    Fin
